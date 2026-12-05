@@ -84,3 +84,40 @@
   justify-content: center;
   margin-top: 32px;
 }
+
+/* ---- Laravel integration (added; original styles above unchanged) ---- */
+.blog-filter-tabs a.tab-btn {
+  text-decoration: none;
+}
+.blog-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 36px;
+}
+.blog-page-btn {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--blue-logo);
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 9px 15px;
+  text-decoration: none;
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+.blog-page-btn:hover {
+  color: var(--red-logo);
+  border-color: var(--red-logo);
+}
+.blog-page-btn.is-current {
+  background: var(--blue-logo);
+  border-color: var(--blue-logo);
+  color: #ffffff;
+}
+.blog-page-btn.is-disabled {
+  color: #94a3b8;
+  pointer-events: none;
+}

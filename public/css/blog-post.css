@@ -323,3 +323,84 @@
   .bp-layout { grid-template-columns: 1fr; }
   .bp-sidebar { position: static; }
 }
+
+/* ---- Laravel integration (added; original styles above unchanged) ---- */
+/* Rich editor content: images, captions, tables and video embeds */
+.bp-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.bp-content figure {
+  margin: 22px 0;
+}
+.bp-content figcaption {
+  font-size: 0.85rem;
+  color: #64748b;
+  text-align: center;
+  margin-top: 8px;
+}
+.bp-content iframe {
+  max-width: 100%;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+  border-radius: 12px;
+  margin: 18px 0;
+}
+.bp-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 22px 0;
+  font-size: 0.95rem;
+}
+.bp-content th,
+.bp-content td {
+  border: 1px solid #e2e8f0;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+.bp-content th {
+  background: #f8fafc;
+  font-weight: 800;
+}
+.bp-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 28px;
+}
+.bp-tag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--blue-logo);
+  background: #eef4fc;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+.bp-share {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid #eef2f6;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+.bp-share span {
+  color: var(--ink-strong);
+  font-family: var(--font-display);
+}
+.bp-share a {
+  color: var(--blue-logo);
+  text-decoration: none;
+}
+.bp-share a:hover {
+  color: var(--red-logo);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

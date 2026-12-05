@@ -1,0 +1,18 @@
+# Rob Tech World — repo-root .htaccess
+#
+# Preferred hosting setup: point the document root at public/ (see DEPLOYMENT.md).
+# This file is the fallback for shared hosting where the document root must stay
+# at the repository root: it hides application internals and forwards every
+# request into public/, where Laravel's own .htaccess takes over. Existing
+# static pages/assets are served from public/ unchanged.
+
+RewriteEngine On
+
+# Never expose application internals or secrets.
+RewriteRule ^\.env(\..*)?$ - [F,L]
+RewriteRule ^(app|bootstrap|config|database|resources|routes|storage|tests|vendor)(/|$) - [F,L]
+RewriteRule ^(composer\.(json|lock)|phpunit\.xml|artisan|package\.json|vite\.config\.js)$ - [F,L]
+
+# Forward everything else into public/ (unless already going there).
+RewriteCond %{REQUEST_URI} !^/public/
+RewriteRule ^(.*)$ public/$1 [L]
