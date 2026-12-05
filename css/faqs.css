@@ -1,0 +1,24 @@
+/* FAQs Page Specific Styles (faqs.html) */
+
+/* ---------- FAQS PAGE ---------- */
+.faqs-hero {
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+}
+
+.faqs-hero-inner {
+  max-width: 780px;
+}
+
+.faqs-hero-lead {
+  color: #000000;
+  margin-bottom: 24px;
+}
+
+.faq-filter-tabs {
+  margin-top: 0;
+}
+
+.faq-item.hidden-card {
+  display: none;
+}

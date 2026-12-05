@@ -1,0 +1,1886 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Add Social Media to Google Search Console (2026) | Rob Tech World</title>
+  <meta name="description" content="Google Search Console is no longer limited to tracking website pages. In July 2026, Google introduced Platform Properties, a new [&amp;hellip;]" />
+  <link rel="icon" type="image/webp" href="../images/robtech-logo.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../css/blog-post.css" />
+</head>
+<body>
+  <!-- Scroll Progress Line -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <a href="tel:+919816143435" class="top-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +91 98161 43435
+        </a>
+        <span class="top-sep">/</span>
+        <a href="tel:+917876715398" class="top-link">+91 78767 15398</a>
+        <span class="top-sep hide-sm">/</span>
+        <a href="mailto:robin@robtechworld.com" class="top-link hide-sm">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          robin@robtechworld.com
+        </a>
+      </div>
+      <div class="top-bar-right">
+        <span class="top-locations">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Global Offices: India HQ &bull; USA &bull; Canada
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo" aria-label="Rob Tech World Home">
+        <img src="../images/robtech-logo.webp" alt="Rob Tech World" width="168" height="56" />
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <div class="nav-dropdown has-simple">
+          <a href="../about.html" class="nav-link nav-link-dd" aria-haspopup="true">
+            About
+            <svg class="dd-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <div class="about-dropdown" role="menu" aria-label="About Menu">
+            <a href="../about.html" class="about-dd-item" role="menuitem">
+              <div>
+                <strong>About Rob Tech World</strong>
+                <small>Story, Mission &amp; Leadership</small>
+              </div>
+              <span class="mb-arrow">&rarr;</span>
+            </a>
+            <a href="../about-team.html" class="about-dd-item" role="menuitem">
+              <div>
+                <strong>Our Team</strong>
+                <small>Meet Our In-House Specialists</small>
+              </div>
+              <span class="mb-arrow">&rarr;</span>
+            </a>
+          </div>
+        </div>
+        <!-- SERVICES UNIQUE INTERACTIVE MEGA MENU -->
+        <div class="nav-dropdown has-mega">
+          <a href="../services.html" class="nav-link nav-link-dd" aria-haspopup="true">
+            Services
+            <svg class="dd-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <div class="mega-bento" role="region" aria-label="Services Mega Menu">
+            <div class="mb-rail" role="tablist" aria-label="Service Categories">
+              <a href="../services.html#web-software" class="mb-rail-item active" data-mega-target="srv-web">
+                <span class="mc-num">01</span>
+                <div>
+                  <strong>Website &amp; Software</strong>
+                  <small>Custom, WordPress, CRM</small>
+                </div>
+                <span class="mb-arrow">&rarr;</span>
+              </a>
+              <a href="../services.html#seo-growth" class="mb-rail-item" data-mega-target="srv-seo">
+                <span class="mc-num red">02</span>
+                <div>
+                  <strong>SEO Services</strong>
+                  <small>Technical, Local &amp; Audit</small>
+                </div>
+                <span class="mb-arrow">&rarr;</span>
+              </a>
+              <a href="../services.html#paid-ads" class="mb-rail-item" data-mega-target="srv-ads">
+                <span class="mc-num">03</span>
+                <div>
+                  <strong>PPC &amp; Lead Gen</strong>
+                  <small>Google, Meta &amp; Funnels</small>
+                </div>
+                <span class="mb-arrow">&rarr;</span>
+              </a>
+              <a href="../services.html#ui-ux-design" class="mb-rail-item" data-mega-target="srv-design">
+                <span class="mc-num red">04</span>
+                <div>
+                  <strong>UI/UX &amp; Brand</strong>
+                  <small>Identity &amp; Creatives</small>
+                </div>
+                <span class="mb-arrow">&rarr;</span>
+              </a>
+            </div>
+
+            <div class="mb-stage">
+              <!-- Panel 1: Web & Software -->
+              <div class="mb-pane active" id="srv-web">
+                <div class="mb-pane-head">
+                  <span>Engineering &amp; Platforms</span>
+                  <a href="../services.html#web-software">View All &rarr;</a>
+                </div>
+                <div class="mb-items-grid">
+                  <a href="../services/custom-website-design.html" class="mb-link-card">
+                    <strong>Custom Website Design</strong>
+                    <small>Responsive UI &amp; conversion builds</small>
+                  </a>
+                  <a href="../services/wordpress-woocommerce.html" class="mb-link-card">
+                    <strong>WordPress &amp; WooCommerce</strong>
+                    <small>Custom themes, speed &amp; security</small>
+                  </a>
+                  <a href="../services/ecommerce-shopify-stores.html" class="mb-link-card">
+                    <strong>E-commerce &amp; Shopify</strong>
+                    <small>High-converting online storefronts</small>
+                  </a>
+                  <a href="../services/laravel-custom-crm.html" class="mb-link-card">
+                    <strong>Laravel &amp; Custom CRM</strong>
+                    <small>SaaS, Healthcare &amp; Real Estate CRM</small>
+                  </a>
+                  <a href="../services/ai-development-automation.html" class="mb-link-card">
+                    <strong>AI Development Services</strong>
+                    <small>Smart workflows &amp; automation</small>
+                  </a>
+                  <a href="../services/website-maintenance-support.html" class="mb-link-card">
+                    <strong>Maintenance &amp; Support</strong>
+                    <small>24/7 monitoring, backups &amp; fixes</small>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Panel 2: SEO -->
+              <div class="mb-pane" id="srv-seo">
+                <div class="mb-pane-head">
+                  <span>Organic Search &amp; Authority</span>
+                  <a href="../services.html#seo-growth">View All &rarr;</a>
+                </div>
+                <div class="mb-items-grid">
+                  <a href="../services/keyword-research-strategy.html" class="mb-link-card">
+                    <strong>Keyword Research &amp; Strategy</strong>
+                    <small>High-intent buyer keyword mapping</small>
+                  </a>
+                  <a href="../services/on-page-technical-seo.html" class="mb-link-card">
+                    <strong>On-Page &amp; Technical SEO</strong>
+                    <small>Core Web Vitals, schema &amp; crawl fixes</small>
+                  </a>
+                  <a href="../services/off-page-link-building.html" class="mb-link-card">
+                    <strong>Off-Page &amp; Link Building</strong>
+                    <small>White-hat authority &amp; PR outreach</small>
+                  </a>
+                  <a href="../services/local-seo-google-maps.html" class="mb-link-card">
+                    <strong>Local SEO &amp; Maps</strong>
+                    <small>Dominate local pack &amp; city searches</small>
+                  </a>
+                  <a href="../services/seo-competitor-audit.html" class="mb-link-card">
+                    <strong>SEO &amp; Competitor Audit</strong>
+                    <small>Backlink audit &amp; gap opportunities</small>
+                  </a>
+                  <a href="../services/ecommerce-ai-seo.html" class="mb-link-card">
+                    <strong>E-commerce SEO</strong>
+                    <small>Category &amp; product ranking scale</small>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Panel 3: PPC & Lead Gen -->
+              <div class="mb-pane" id="srv-ads">
+                <div class="mb-pane-head">
+                  <span>Paid Media &amp; Funnels</span>
+                  <a href="../services.html#paid-ads">View All &rarr;</a>
+                </div>
+                <div class="mb-items-grid">
+                  <a href="../services/google-search-shopping-ads.html" class="mb-link-card">
+                    <strong>Google Ads (PPC)</strong>
+                    <small>High-intent search &amp; shopping campaigns</small>
+                  </a>
+                  <a href="../services/meta-social-advertising.html" class="mb-link-card">
+                    <strong>Meta &amp; Social Ads</strong>
+                    <small>Targeted Facebook &amp; Instagram leads</small>
+                  </a>
+                  <a href="../services/display-remarketing.html" class="mb-link-card">
+                    <strong>Display &amp; Remarketing</strong>
+                    <small>Re-engage visitors &amp; lower CPA</small>
+                  </a>
+                  <a href="../services/b2b-lead-generation.html" class="mb-link-card">
+                    <strong>B2B Lead Generation</strong>
+                    <small>Qualified pipeline for sales teams</small>
+                  </a>
+                  <a href="../services/sales-funnel-development.html" class="mb-link-card">
+                    <strong>Sales Funnel Development</strong>
+                    <small>Landing pages &amp; conversion flows</small>
+                  </a>
+                  <a href="../services/email-marketing-automation.html" class="mb-link-card">
+                    <strong>Email Marketing Campaigns</strong>
+                    <small>Automated nurture &amp; retention</small>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Panel 4: UI/UX & Brand -->
+              <div class="mb-pane" id="srv-design">
+                <div class="mb-pane-head">
+                  <span>Identity &amp; Visual Craft</span>
+                  <a href="../services.html#ui-ux-design">View All &rarr;</a>
+                </div>
+                <div class="mb-items-grid">
+                  <a href="../services/logo-brand-identity.html" class="mb-link-card">
+                    <strong>Logo &amp; Brand Identity</strong>
+                    <small>Memorable brand systems &amp; guides</small>
+                  </a>
+                  <a href="../services/ui-ux-figma-systems.html" class="mb-link-card">
+                    <strong>UI/UX &amp; Landing Pages</strong>
+                    <small>Figma prototypes &amp; clean user flows</small>
+                  </a>
+                  <a href="../services/website-redesign.html" class="mb-link-card">
+                    <strong>Website Redesign</strong>
+                    <small>Modernize outdated sites for speed</small>
+                  </a>
+                  <a href="../services/social-banner-ad-creatives.html" class="mb-link-card">
+                    <strong>Social &amp; Banner Ads</strong>
+                    <small>Scroll-stopping ad creative sets</small>
+                  </a>
+                  <a href="../services/brochure-packaging-design.html" class="mb-link-card">
+                    <strong>Brochure &amp; Packaging</strong>
+                    <small>Print collateral &amp; product boxes</small>
+                  </a>
+                  <a href="../services/infographics-pitch-decks.html" class="mb-link-card">
+                    <strong>Infographics &amp; Pitch Decks</strong>
+                    <small>Investor &amp; enterprise presentations</small>
+                  </a>
+                </div>
+              </div>
+
+              <div class="mb-stage-bar">
+                <span>750+ Projects Delivered &bull; 4.9/5 Google Rating</span>
+                <button type="button" class="mb-cta open-quote-modal">Book Free Strategy Call &rarr;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- INDUSTRIES UNIQUE INTERACTIVE MEGA MENU -->
+        <div class="nav-dropdown has-mega">
+          <a href="../index.html#industries" class="nav-link nav-link-dd" aria-haspopup="true">
+            Industries
+            <svg class="dd-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <div class="mega-bento mega-bento-sm" role="region" aria-label="Industries Mega Menu">
+            <div class="mb-rail" role="tablist" aria-label="Industry Sectors">
+              <a href="../index.html#industries" class="mb-rail-item active" data-mega-target="ind-pro">
+                <span class="mc-num">01</span>
+                <div>
+                  <strong>Specialized SEO</strong>
+                  <small>Legal, Medical, Real Estate</small>
+                </div>
+                <span class="mb-arrow">&rarr;</span>
+              </a>
+              <a href="../index.html#industries" class="mb-rail-item" data-mega-target="ind-com">
+                <span class="mc-num red">02</span>
+                <div>
+                  <strong>Commerce &amp; Care</strong>
+                  <small>Retail, Pharma, Hospitality</small>
+                </div>
+                <span class="mb-arrow">&rarr;</span>
+              </a>
+              <a href="../index.html#industries" class="mb-rail-item" data-mega-target="ind-b2b">
+                <span class="mc-num">03</span>
+                <div>
+                  <strong>B2B &amp; Enterprise</strong>
+                  <small>SaaS, EdTech, Industrial</small>
+                </div>
+                <span class="mb-arrow">&rarr;</span>
+              </a>
+            </div>
+
+            <div class="mb-stage">
+              <div class="mb-pane active" id="ind-pro">
+                <div class="mb-pane-head">
+                  <span>High-Trust Local &amp; Lead SEO</span>
+                  <a href="../index.html#industries">All Sectors &rarr;</a>
+                </div>
+                <div class="mb-items-grid">
+                  <a href="../index.html#industries" class="mb-link-card"><strong>SEO for Lawyers</strong><small>Lead-focused law firm websites</small></a>
+                  <a href="../index.html#industries" class="mb-link-card"><strong>Doctors &amp; Healthcare</strong><small>Clinic portals &amp; patient bookings</small></a>
+                  <a href="../index.html#industries" class="mb-link-card"><strong>Real Estate</strong><small>Property listings &amp; CRM funnels</small></a>
+                  <a href="../index.html#industries" class="mb-link-card"><strong>Immigration Firms</strong><small>Visa consulting &amp; global SEO</small></a>
+                </div>
+              </div>
+
+              <div class="mb-pane" id="ind-com">
+                <div class="mb-pane-head">
+                  <span>Consumer &amp; Retail Brands</span>
+                  <a href="../index.html#industries">All Sectors &rarr;</a>
+                </div>
+                <div class="mb-items-grid">
+                  <a href="../index.html#industries" class="mb-link-card"><strong>E-commerce &amp; Retail</strong><small>Shopify &amp; WooCommerce growth</small></a>
+                  <a href="../index.html#industries" class="mb-link-card"><strong>Pharma &amp; Nutraceutical</strong><small>Compliant product &amp; brand SEO</small></a>
+                  <a href="../index.html#industries" class="mb-link-card"><strong>Travel &amp; Hospitality</strong><small>Hotels, tours &amp; booking engines</small></a>
+                  <a href="../index.html#industries" class="mb-link-card"><strong>Restaurants &amp; Food</strong><small>Local discovery &amp; online ordering</small></a>
+                </div>
+              </div>
+
+              <div class="mb-pane" id="ind-b2b">
+                <div class="mb-pane-head">
+                  <span>B2B &amp; Scalable Tech</span>
+                  <a href="../index.html#industries">All Sectors &rarr;</a>
+                </div>
+                <div class="mb-items-grid">
+                  <a href="../index.html#industries" class="mb-link-card"><strong>IT, Software &amp; SaaS</strong><small>US &amp; global B2B pipeline growth</small></a>
+                  <a href="../index.html#industries" class="mb-link-card"><strong>Education &amp; Coaching</strong><small>Course portals &amp; student leads</small></a>
+                  <a href="../index.html#industries" class="mb-link-card"><strong>Construction &amp; Architecture</strong><small>Portfolio showcases &amp; inquiries</small></a>
+                  <a href="../index.html#industries" class="mb-link-card"><strong>Manufacturing &amp; Finance</strong><small>Industrial B2B &amp; advisory sites</small></a>
+                </div>
+              </div>
+
+              <div class="mb-stage-bar">
+                <span>Serving India, USA, Canada, UK &amp; UAE</span>
+                <a href="../index.html#case-studies" class="mb-cta">View Case Studies &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-dropdown has-simple">
+          <a href="../index.html#case-studies" class="nav-link nav-link-dd" aria-haspopup="true">
+            Our Work
+            <svg class="dd-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <div class="about-dropdown" role="menu" aria-label="Our Work Menu">
+            <a href="../success-stories.html" class="about-dd-item" role="menuitem">
+              <div>
+                <strong>Success Stories</strong>
+                <small>Client Outcomes &amp; 4.9/5 Reviews</small>
+              </div>
+              <span class="mb-arrow">&rarr;</span>
+            </a>
+            <a href="../case-studies.html" class="about-dd-item" role="menuitem">
+              <div>
+                <strong>Case Studies</strong>
+                <small>Measurable SEO &amp; Growth Wins</small>
+              </div>
+              <span class="mb-arrow">&rarr;</span>
+            </a>
+            <a href="../portfolio.html" class="about-dd-item" role="menuitem">
+              <div>
+                <strong>Portfolio</strong>
+                <small>Websites, SaaS &amp; Storefronts</small>
+              </div>
+              <span class="mb-arrow">&rarr;</span>
+            </a>
+          </div>
+        </div>
+        <a href="../blogs.html" class="nav-link active">Blogs</a>
+        <a href="../faqs.html" class="nav-link">FAQs</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary open-quote-modal">
+          Get a Free Quote
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <img src="../images/robtech-logo.webp" alt="Rob Tech World" height="42" />
+      <button type="button" class="drawer-close" id="mobileCloseBtn" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="../about.html" class="mobile-link">About Us</a>
+      <a href="../services.html" class="mobile-link">Services</a>
+      <a href="../index.html#strategy" class="mobile-link">Our Process</a>
+      <a href="../index.html#industries" class="mobile-link">Industries</a>
+      <a href="../index.html#case-studies" class="mobile-link">Our Work</a>
+      <a href="../success-stories.html" class="mobile-link">Success Stories</a>
+      <a href="../blogs.html" class="mobile-link">Blogs</a>
+      <a href="../faqs.html" class="mobile-link">FAQs</a>
+      <a href="../contact.html" class="mobile-link">Contact</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <button type="button" class="btn btn-primary btn-block open-quote-modal">Get a Free Quote</button>
+      <a href="tel:+919816143435" class="btn btn-outline btn-block">Call +91 98161 43435</a>
+    </div>
+  </div>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <main>
+    <section class="bp-hero">
+      <div class="container">
+        <div class="bp-hero-inner">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a>
+            <span>/</span>
+            <a href="../blogs.html">Blogs</a>
+            <span>/</span>
+            <span>How to Add Social Media to Google Search Console (2026)</span>
+          </nav>
+          <span class="section-eyebrow">Rob Tech World Insights</span>
+          <h1 class="bp-title">How to Add Social Media to Google Search Console (2026)</h1>
+          <div class="bp-meta">
+            <span class="bp-meta-pill">Latest Updates</span>
+            <span>Jul 17, 2026</span>
+            <span>By Rob Tech World Team</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bp-section">
+      <div class="container">
+        <div class="bp-layout">
+          <article class="bp-article">
+            <div class="bp-featured-img">
+              <img src="../images/blog/unnamed-7.png" alt="How to Add Social Media to Google Search Console (2026)" />
+            </div>
+            <div class="bp-content">
+              <p>Google Search Console is no longer limited to tracking website pages. In July 2026, Google introduced <strong>Platform Properties</strong>, a new property type that allows creators, businesses, publishers and marketing agencies to monitor how selected social media content performs on Google.</p>
+<p>Therefore, learning <strong>How to Add Social Media to Google Search Console</strong> has become important for brands that depend on Instagram posts, YouTube videos, TikTok content and X posts for online visibility.</p>
+<p>The new feature allows eligible users to connect supported social accounts and view information such as Google Search impressions, clicks, click-through rates, average positions, search queries and high-performing posts.</p>
+<p>At Rob Tech World, we see this update as an important step toward combining website SEO, social media SEO, creator analytics and AI search visibility within a broader organic marketing strategy.</p>
+<p>However, Platform Properties should not be confused with normal social media analytics. Google Search Console only reports how social content performs on Google Search, Discover and Google News. It does not replace Instagram Insights, TikTok Analytics, YouTube Studio or X Analytics.&nbsp;</p>
+<h2><strong>What Is Google Search Console Social Media Integration (2026)?</strong></h2>
+<p><strong>Google Search Console Social Media Integration (2026)</strong> refers to the introduction of Platform Properties for supported social and video platforms.</p>
+<p>A Platform Property represents an account or channel hosted on a third-party platform instead of a website owned and hosted by you.</p>
+<p>For example, a Platform Property may represent:</p>
+<ul>
+<li>An Instagram profile</li>
+
+
+
+<li>A TikTok account</li>
+
+
+
+<li>An X account</li>
+
+
+
+<li>A YouTube channel</li>
+</ul>
+<p>Google officially announced Platform Properties on July 7, 2026. The update allows creators, including those without a separate website, to understand how their social and video posts are discovered through Google Search and Discover.&nbsp;</p>
+<p>Before this update, Search Console primarily focused on websites using Domain Properties or URL-Prefix Properties. Now, users may also be able to add a supported social account as an individual property.</p>
+<p>This development reflects how modern search behaviour has changed. People increasingly discover videos, social posts, product demonstrations, personal experiences and creator content directly within Google results.</p>
+<p>Those unfamiliar with crawling, indexing and search performance may first read this guide to<a href="../index.html#services"> search engine basics</a>.</p>
+<h2><strong>Google Search Console Adds Reports for Social Posts</strong></h2>
+<p>The keyword <strong>Google Search Console Adds Reports For Social Posts</strong> describes one of the most important search analytics developments of 2026.</p>
+<p>Once a supported account is connected, Google may provide access to three main reporting areas.</p>
+<h3><strong>1. Performance Report</strong></h3>
+<p>The Performance report can show:</p>
+<ul>
+<li>Total clicks</li>
+
+
+
+<li>Total impressions</li>
+
+
+
+<li>Average click-through rate</li>
+
+
+
+<li>Average search position</li>
+
+
+
+<li>Search queries</li>
+
+
+
+<li>Individual posts or content URLs</li>
+
+
+
+<li>Countries</li>
+
+
+
+<li>Devices</li>
+
+
+
+<li>Search appearance</li>
+
+
+
+<li>Google Search traffic</li>
+
+
+
+<li>Discover traffic, when available</li>
+
+
+
+<li>Google News traffic, when available</li>
+</ul>
+<p>This report helps identify which social posts are bringing users from Google.</p>
+<h3><strong>2. Insights Report</strong></h3>
+<p>The Insights report offers an easier overview of:</p>
+<ul>
+<li>Recent traffic changes</li>
+
+
+
+<li>Top-performing posts</li>
+
+
+
+<li>Trending content</li>
+
+
+
+<li>Search queries</li>
+
+
+
+<li>Content discovery patterns</li>
+
+
+
+<li>Audience growth opportunities</li>
+</ul>
+<p>Google states that the top Insights summary may include clicks from several Google surfaces. However, some detailed cards may focus specifically on web search, meaning the totals in separate sections may not always match.&nbsp;&nbsp;&nbsp;</p>
+<h3><strong>3. Achievements</strong></h3>
+<p>The Achievements section highlights growth milestones, such as reaching a new number of Google Search clicks during the previous 28 days.</p>
+<p>These achievements can help creators and marketing teams monitor progress without manually comparing every date range.&nbsp;</p>
+<h2><strong>What Are Google Search Console Platform Properties?</strong></h2>
+<p><strong>Google Search Console Platform Properties</strong> are separate properties created for eligible social media profiles or video channels.</p>
+<p>Each connected account is treated independently.</p>
+<p>For example, when a business has one Instagram account, two YouTube channels and one TikTok account, each account or channel should be added as a separate Platform Property.</p>
+<p>Google currently describes two possible verification methods:</p>
+<ol>
+<li>Direct authorisation through the relevant social platform.</li>
+
+
+
+<li>Automated connection through an existing website property when Google can identify the relationship.</li>
+</ol>
+<p>The exact verification process can vary according to the platform, account configuration, rollout availability and permissions.&nbsp;&nbsp;&nbsp;</p>
+<h2><strong>Which Social Media Platforms Are Supported?</strong></h2>
+<p>At launch, Google supports four platforms.</p>
+<p>The supported list may expand in the future. As of July 2026, Google’s official documentation lists Instagram, TikTok, X and YouTube.&nbsp;&nbsp;&nbsp;</p>
+<h2><strong>Platform Properties vs Social Channels in Search Console</strong></h2>
+<p>It is important to understand the difference between <strong>Platform Properties</strong> and the earlier experimental feature called <strong>social channels in Search Console</strong>.</p>
+<h3><strong>Social Channel Insights</strong></h3>
+<p>Social Channel Insights are automatically identified social accounts that Google believes are related to a verified website.</p>
+<p>This experimental feature may display social channels connected with a site inside the Insights report.</p>
+<p>However:</p>
+<ul>
+<li>It is not available for every website.</li>
+
+
+
+<li>Users cannot always select their own channels.</li>
+
+
+
+<li>Users cannot manually add specific channels through this section.</li>
+
+
+
+<li>Channels can be removed from Insights.</li>
+
+
+
+<li>Google determines which related channels appear.</li>
+</ul>
+<p>Google describes Social Channel Insights as experimental.&nbsp;&nbsp;&nbsp;</p>
+<h3><strong>Platform Properties</strong></h3>
+<p>Platform Properties are created separately.</p>
+<p>They require account ownership verification and provide dedicated reporting for a particular Instagram, TikTok, X or YouTube account.</p>
+<p>Therefore, Platform Properties provide greater control than automatically detected social channel insights.</p>
+<h2><strong>Benefits of Connecting Social Media Accounts with Google Search Console</strong></h2>
+<p>When you <strong>Connect Social Media Accounts with Google Search Console</strong>, you can understand how people discover your content outside the social platform itself.</p>
+<h3><strong>Find the Search Queries Driving Visibility</strong></h3>
+<p>Search Console may show the queries that caused your social content to appear in Google.</p>
+<p>For example, an Instagram reel about home workouts may appear for searches such as:</p>
+<ul>
+<li>Beginner home workout routine</li>
+
+
+
+<li>Exercises without gym equipment</li>
+
+
+
+<li>Full-body workout at home</li>
+
+
+
+<li>Quick fitness routine</li>
+</ul>
+<p>This information can help improve future captions, video titles, spoken content, hashtags and content topics.</p>
+<h3><strong>Identify Social Posts That Rank on Google</strong></h3>
+<p>The Performance report can help identify which posts earn the most:</p>
+<ul>
+<li>Impressions</li>
+
+
+
+<li>Clicks</li>
+
+
+
+<li>Search visibility</li>
+
+
+
+<li>Average positions</li>
+
+
+
+<li>Discover exposure</li>
+</ul>
+<p>Instead of guessing which content is search-friendly, creators can use actual Google performance data.</p>
+<h3><strong>Measure Content Beyond Followers and Likes</strong></h3>
+<p>Platform analytics usually focus on views, reach, likes, comments, watch time and followers.</p>
+<p>Search Console provides another perspective by showing how content performs when people search on Google.</p>
+<p>This is especially useful for educational, product-led and evergreen social content.</p>
+<h3><strong>Discover New Content Opportunities</strong></h3>
+<p>Queries with high impressions but low clicks may indicate that the content is visible but not attractive enough.</p>
+<p>Creators can then improve:</p>
+<ul>
+<li>Titles</li>
+
+
+
+<li>Captions</li>
+
+
+
+<li>Thumbnails</li>
+
+
+
+<li>Video introductions</li>
+
+
+
+<li>Descriptions</li>
+
+
+
+<li>Topic relevance</li>
+
+
+
+<li>Calls to action</li>
+</ul>
+<h3><strong>Build a Connected SEO Strategy</strong></h3>
+<p>Social data should not be studied separately from website SEO.</p>
+<p>For example, a high-performing Instagram topic can become:</p>
+<ul>
+<li>A detailed website article</li>
+
+
+
+<li>A YouTube video</li>
+
+
+
+<li>A TikTok series</li>
+
+
+
+<li>A product guide</li>
+
+
+
+<li>A comparison page</li>
+
+
+
+<li>An FAQ page</li>
+</ul>
+<p>Businesses can use the<a href="../index.html#services"> SEO checklist for small businesses in 2026</a> to connect these social opportunities with their website strategy.</p>
+<h2><strong>Requirements Before Adding a Social Account</strong></h2>
+<p>Before following the Platform Properties setup guide, confirm the following requirements.</p>
+<h3><strong>You Need a Google Account</strong></h3>
+<p>The Google account used to access Search Console should belong to the business, creator or authorised team member.</p>
+<p>Avoid setting up important properties under the personal account of a temporary employee or outside freelancer.</p>
+<h3><strong>You Need Access to the Social Account</strong></h3>
+<p>You must be able to sign in to the Instagram, TikTok, X or YouTube account.</p>
+<p>For business accounts, confirm that you have the necessary owner or administrator permissions.</p>
+<h3><strong>The Feature Must Be Available in Your Account</strong></h3>
+<p>Google is gradually rolling out Platform Properties.</p>
+<p>Therefore, some users may not immediately see Instagram, TikTok, X or YouTube in the Add Property screen.</p>
+<p>The absence of these options does not necessarily indicate an account problem. It may simply mean the rollout has not reached that Search Console account yet.&nbsp;</p>
+<h3><strong>Use the Correct Social Account</strong></h3>
+<p>Verify that you are authorising the intended profile.</p>
+<p>Businesses managing several pages, channels or client accounts should check the username and account details before approving the connection.</p>
+<p>The following process explains <strong>How to Add Social Media to Google Search Console</strong> through Platform Properties.</p>
+<h2><strong>Step 1: Open Google Search Console</strong></h2>
+<p>Sign in to Google Search Console with the Google account that should own or manage the property.</p>
+<p>You do not necessarily need a website property before adding a Platform Property. Google introduced this feature for website owners as well as creators who may not have their own websites.&nbsp;</p>
+<h2><strong>Step 2: Open the Property Selector</strong></h2>
+<p>Click the property selector in the upper-left section of Search Console.</p>
+<p>This menu displays all website and platform properties available to your Google account.</p>
+<h2><strong>Step 3: Select “Add Property”</strong></h2>
+<p>Scroll to the bottom of the property list and select <strong>Add Property</strong>.</p>
+<p>The setup screen may display options for website properties and supported platform accounts.</p>
+<h2><strong>Step 4: Select the Social Platform</strong></h2>
+<p>Select the relevant platform:</p>
+<ul>
+<li>Instagram</li>
+
+
+
+<li>TikTok</li>
+
+
+
+<li>X</li>
+
+
+
+<li>YouTube</li>
+</ul>
+<p>When the platform options are not visible, the feature may still be rolling out to your account.</p>
+<h2><strong>Step 5: Authorise the Connection</strong></h2>
+<p>Click <strong>Add</strong> beside the required platform and follow the on-screen instructions.</p>
+<p>Search Console may ask you to:</p>
+<ul>
+<li>Sign in to the platform</li>
+
+
+
+<li>Select an account or channel</li>
+
+
+
+<li>Review the requested permissions</li>
+
+
+
+<li>Approve the connection</li>
+
+
+
+<li>Confirm ownership</li>
+</ul>
+<p>Google says Platform Properties can be verified through direct platform login or an automated connection with an existing website property.&nbsp;&nbsp;&nbsp;</p>
+<h2><strong>Step 6: Confirm Ownership</strong></h2>
+<p>After successful verification, Search Console should display a confirmation message.</p>
+<p>Select <strong>Go to Property</strong> to open the newly created Platform Property.</p>
+<h2><strong>Step 7: Allow Data to Process</strong></h2>
+<p>Performance information may not appear immediately.</p>
+<p>Google states that new Platform Properties can take a few days to collect and process data.</p>
+<p>Only data collected after setup may initially appear. Therefore, a newly created property may have empty or partial charts.&nbsp;&nbsp;&nbsp;</p>
+<h2><strong>Step 8: Repeat the Process for Other Accounts</strong></h2>
+<p>Each account or channel must be added separately.</p>
+<p>For example:</p>
+<ul>
+<li>Brand Instagram account</li>
+
+
+
+<li>Founder Instagram account</li>
+
+
+
+<li>Main YouTube channel</li>
+
+
+
+<li>Secondary YouTube channel</li>
+
+
+
+<li>TikTok account</li>
+
+
+
+<li>X account</li>
+</ul>
+<p>Google allows users to manage multiple properties through the property selector.&nbsp;&nbsp;&nbsp;</p>
+<p>The process for <strong>How to Connect Google Search Console with Instagram</strong> is straightforward when Platform Properties are available.</p>
+<ol>
+<li>Open Google Search Console.</li>
+
+
+
+<li>Open the property selector.</li>
+
+
+
+<li>Select <strong>Add Property</strong>.</li>
+
+
+
+<li>Find Instagram under Platform Properties.</li>
+
+
+
+<li>Click <strong>Add</strong>.</li>
+
+
+
+<li>Sign in to the correct Instagram account.</li>
+
+
+
+<li>Review the authorisation request.</li>
+
+
+
+<li>Approve the connection.</li>
+
+
+
+<li>Wait for verification.</li>
+
+
+
+<li>Open the new Instagram property.</li>
+</ol>
+<p>Once connected, the property may display Instagram posts, reels or stories that receive visibility through Google.</p>
+<p>Google states that an Instagram story can count as an impression when it appears in Google results. A click may be counted when a user selects that story from the search result.&nbsp;&nbsp;&nbsp;</p>
+<p>Search Console does not show the complete performance of the story inside Instagram. Continue using Instagram Insights for on-platform reach, views, replies and engagement.</p>
+<p>To create a YouTube Platform Property:</p>
+<ol>
+<li>Sign in to Search Console.</li>
+
+
+
+<li>Select <strong>Add Property</strong>.</li>
+
+
+
+<li>Choose YouTube.</li>
+
+
+
+<li>Sign in to the Google account that owns or manages the channel.</li>
+
+
+
+<li>Select the correct YouTube channel.</li>
+
+
+
+<li>Approve the requested connection.</li>
+
+
+
+<li>Complete ownership verification.</li>
+
+
+
+<li>Open the property and allow time for data collection.</li>
+</ol>
+<p>The resulting reports focus on how YouTube videos perform across Google Search, Discover or Google News when applicable.</p>
+<p>They do not replace YouTube Studio.</p>
+<p>Use YouTube Studio to monitor:</p>
+<ul>
+<li>YouTube Search traffic</li>
+
+
+
+<li>Browse features</li>
+
+
+
+<li>Suggested videos</li>
+
+
+
+<li>Subscribers</li>
+
+
+
+<li>Watch time</li>
+
+
+
+<li>Audience retention</li>
+
+
+
+<li>Engagement</li>
+
+
+
+<li>Revenue</li>
+</ul>
+<p>Use Search Console to monitor the external Google Search visibility of YouTube content.</p>
+<p>To connect TikTok:</p>
+<ol>
+<li>Open Search Console.</li>
+
+
+
+<li>Select <strong>Add Property</strong>.</li>
+
+
+
+<li>Choose TikTok.</li>
+
+
+
+<li>Sign in to the authorised TikTok account.</li>
+
+
+
+<li>Review the connection.</li>
+
+
+
+<li>Complete verification.</li>
+
+
+
+<li>Open the new property.</li>
+
+
+
+<li>Wait several days for the first report.</li>
+</ol>
+<p>Search Console will not show the total number of times a TikTok video appeared within the TikTok app.</p>
+<p>It focuses on impressions and interactions generated through Google surfaces.&nbsp;&nbsp;&nbsp;</p>
+<p>To connect an X account:</p>
+<ol>
+<li>Open the Search Console property selector.</li>
+
+
+
+<li>Select <strong>Add Property</strong>.</li>
+
+
+
+<li>Choose X.</li>
+
+
+
+<li>Sign in to the relevant X account.</li>
+
+
+
+<li>Approve authorisation.</li>
+
+
+
+<li>Confirm the account.</li>
+
+
+
+<li>Complete setup.</li>
+
+
+
+<li>Review reports after data appears.</li>
+</ol>
+<p>The property can help identify which X posts receive visibility in Google and which queries generate that visibility.</p>
+<p>The <strong>Google Search Console social performance dashboard</strong> may contain the following metrics.</p>
+<h2><strong>Total Clicks</strong></h2>
+<p>Clicks show how many times users clicked your social content from eligible Google surfaces.</p>
+<p>For video content, Google may count a click even when the video opens within a Google viewer rather than taking the user directly to the social platform.&nbsp;&nbsp;&nbsp;</p>
+<h2><strong>Total Impressions</strong></h2>
+<p>Impressions show how often your content appeared in eligible Google results.</p>
+<p>An impression does not mean the user watched the complete video or read the full post.</p>
+<h2><strong>Average Click-Through Rate</strong></h2>
+<p>CTR is calculated by dividing clicks by impressions.</p>
+<p>A high CTR may suggest that the title, preview, thumbnail or content format closely matches the searcher’s needs.</p>
+<h2><strong>Average Position</strong></h2>
+<p>Average position represents the average highest position of the content for eligible Google results.</p>
+<p>It does not represent a position inside Instagram, TikTok, YouTube or X.</p>
+<h2><strong>Queries</strong></h2>
+<p>The query report shows search terms connected to content visibility.</p>
+<p>Some low-volume queries may not be displayed because Search Console applies privacy filtering and data limitations.&nbsp;</p>
+<h2><strong>Content or Posts</strong></h2>
+<p>This dimension identifies the social posts, videos or content URLs receiving Google visibility.</p>
+<h2><strong>Countries and Devices</strong></h2>
+<p>These filters can help creators understand where users are located and whether they are searching through mobile, desktop or tablet devices.</p>
+<h2><strong>Discover and Google News</strong></h2>
+<p>Separate reports may appear when the connected social content receives sufficient traffic from Discover or Google News.</p>
+<p>When no eligible traffic exists, these reports may not be displayed.&nbsp;&nbsp;&nbsp;</p>
+<p>A <strong>Search Console social keyword report</strong> can support content planning in several ways.</p>
+<h2><strong>Find High-Impression, Low-Click Queries</strong></h2>
+<p>These queries show that Google is already associating your content with the subject.</p>
+<p>However, users may not be selecting it.</p>
+<p>Improve the:</p>
+<ul>
+<li>Headline</li>
+
+
+
+<li>Video title</li>
+
+
+
+<li>Thumbnail</li>
+
+
+
+<li>Opening sentence</li>
+
+
+
+<li>Caption</li>
+
+
+
+<li>Content preview</li>
+
+
+
+<li>Search intent match</li>
+</ul>
+<h2><strong>Find Queries With Strong CTR</strong></h2>
+<p>Queries with strong CTR indicate that the content is attracting relevant users.</p>
+<p>Create additional posts covering:</p>
+<ul>
+<li>Related questions</li>
+
+
+
+<li>Beginner guides</li>
+
+
+
+<li>Comparisons</li>
+
+
+
+<li>Mistakes</li>
+
+
+
+<li>Checklists</li>
+
+
+
+<li>Costs</li>
+
+
+
+<li>Benefits</li>
+
+
+
+<li>Step-by-step processes</li>
+</ul>
+<h2><strong>Find Topics Suitable for Website Content</strong></h2>
+<p>When a social post performs well, create a comprehensive webpage covering the same subject.</p>
+<p>This approach can help businesses build topical authority across both websites and social platforms.</p>
+<p>For AI-focused organic strategies, review this guide to the<a href="../index.html#services"> top AI SEO companies in India</a>.</p>
+<h2><strong>Compare Branded and Non-Branded Discovery</strong></h2>
+<p>Branded queries include a company, product or creator name.</p>
+<p>Non-branded queries represent broader discovery.</p>
+<p>A strong strategy should aim to increase both:</p>
+<ul>
+<li>Branded visibility for recognition</li>
+
+
+
+<li>Non-branded visibility for audience growth</li>
+</ul>
+<p>After connecting Instagram, use query and post-level data to improve future content.</p>
+<h3><strong>Add Search Topics Naturally</strong></h3>
+<p>Include relevant phrases naturally within:</p>
+<ul>
+<li>Instagram captions</li>
+
+
+
+<li>Reel titles</li>
+
+
+
+<li>Spoken dialogue</li>
+
+
+
+<li>On-screen text</li>
+
+
+
+<li>Alt text</li>
+
+
+
+<li>Profile information</li>
+</ul>
+<p>Avoid inserting the same keyword repeatedly.</p>
+<h3><strong>Answer a Clear User Question</strong></h3>
+<p>Instagram posts that answer specific questions may have stronger evergreen search potential.</p>
+<p>Examples include:</p>
+<ul>
+<li>How to choose a home gym machine</li>
+
+
+
+<li>How much does a dental implant cost?</li>
+
+
+
+<li>How to clean an air conditioner</li>
+
+
+
+<li>Best season to visit Manali</li>
+
+
+
+<li>How to prepare for an SSC exam</li>
+</ul>
+<h3><strong>Use Descriptive Captions</strong></h3>
+<p>A caption should explain the subject rather than relying entirely on hashtags.</p>
+<p>Write for the user first and include important terms where they improve clarity.</p>
+<h3><strong>Analyse Posts With Strong Impressions</strong></h3>
+<p>Review the structure, format and subject of posts receiving consistent Google impressions.</p>
+<p>Create related content instead of copying the same post.</p>
+<p>Search Console data can support YouTube optimisation by revealing how videos appear on Google.</p>
+<p>Use the information to improve:</p>
+<ul>
+<li>Video titles</li>
+
+
+
+<li>Descriptions</li>
+
+
+
+<li>Chapters</li>
+
+
+
+<li>Thumbnails</li>
+
+
+
+<li>Spoken introductions</li>
+
+
+
+<li>Transcripts</li>
+
+
+
+<li>Supporting website articles</li>
+
+
+
+<li>Related video topics</li>
+</ul>
+<p>For example, when a video appears for a query but receives a low CTR, the thumbnail or title may not communicate the answer clearly.</p>
+<p>When a query produces clicks but average position remains low, the topic may deserve a more comprehensive follow-up video.</p>
+<p>Search Console should be used alongside YouTube Studio rather than as a replacement.</p>
+<p>TikTok content can appear in Google results when Google can discover and understand the post.</p>
+<p>Use Search Console information to:</p>
+<ul>
+<li>Identify searchable content topics</li>
+
+
+
+<li>Improve the first spoken sentence</li>
+
+
+
+<li>Add clear on-screen text</li>
+
+
+
+<li>Write descriptive captions</li>
+
+
+
+<li>Create content around real questions</li>
+
+
+
+<li>Publish updated versions of useful topics</li>
+
+
+
+<li>Connect high-performing videos with website articles</li>
+
+
+
+<li>Improve visual and audio clarity</li>
+</ul>
+<p>Short videos should answer the main question quickly.</p>
+<p>Avoid long introductions that delay the useful information.</p>
+<p>Connecting an account does not directly improve rankings.</p>
+<p>Google clearly states that adding a website or Platform Property does not affect how that property performs in Search. The connection only enables owners to monitor performance.&nbsp;&nbsp;&nbsp;</p>
+<p>However, the data can indirectly support better decisions.</p>
+<p>For example, it can help you:</p>
+<ul>
+<li>Find relevant queries</li>
+
+
+
+<li>Improve content titles</li>
+
+
+
+<li>Create more useful posts</li>
+
+
+
+<li>identify content gaps</li>
+
+
+
+<li>Compare performance</li>
+
+
+
+<li>Build website articles from successful social topics</li>
+
+
+
+<li>Understand Google visibility</li>
+</ul>
+<p>Better content may improve performance, but the act of connecting the property is not a ranking factor.</p>
+<p>AI can assist with:</p>
+<ul>
+<li>Topic research</li>
+
+
+
+<li>Caption ideas</li>
+
+
+
+<li>Video outlines</li>
+
+
+
+<li>Transcript editing</li>
+
+
+
+<li>Title variations</li>
+
+
+
+<li>Content summaries</li>
+
+
+
+<li>Query clustering</li>
+
+
+
+<li>Performance analysis</li>
+</ul>
+<p>However, AI should not be used to mass-produce repetitive posts solely for manipulating Google rankings.</p>
+<p>Google recommends creating original, helpful, people-first content that demonstrates experience, expertise, authoritativeness and trustworthiness.</p>
+<p>Google also states that using AI is not automatically against its guidelines. The problem occurs when automation is primarily used to manipulate rankings or generate low-value content at scale.&nbsp;</p>
+<p>For better AI-era visibility, creators should:</p>
+<ul>
+<li>Share genuine first-hand experience.</li>
+
+
+
+<li>Provide original examples.</li>
+
+
+
+<li>Check AI-generated facts.</li>
+
+
+
+<li>Avoid copied captions.</li>
+
+
+
+<li>Use accurate titles.</li>
+
+
+
+<li>Answer the query directly.</li>
+
+
+
+<li>Add expert review where required.</li>
+
+
+
+<li>Update outdated information.</li>
+
+
+
+<li>Disclose automation when readers would reasonably expect it.</li>
+
+
+
+<li>Avoid publishing unedited AI output.</li>
+</ul>
+<p>Businesses interested in AI visibility can also review the guide on<a href="../index.html#services"> Search Generative AI performance reports in Search Console</a>.</p>
+<p>Platform Properties are useful, but they have clear limitations.</p>
+<h2><strong>They Do Not Measure Complete Social Performance</strong></h2>
+<p>Search Console does not report:</p>
+<ul>
+<li>Total Instagram reach</li>
+
+
+
+<li>Total TikTok views</li>
+
+
+
+<li>YouTube subscriber growth</li>
+
+
+
+<li>X engagement</li>
+
+
+
+<li>Platform-specific followers</li>
+
+
+
+<li>Social advertising results</li>
+
+
+
+<li>Direct messages</li>
+
+
+
+<li>Comments</li>
+
+
+
+<li>Complete watch time</li>
+</ul>
+<p>Use each platform’s own analytics for this information.</p>
+<h2><strong>Only Four Platforms Are Supported</strong></h2>
+<p>Facebook, LinkedIn, Pinterest and several other platforms cannot currently be selected as direct Platform Properties.</p>
+<h2><strong>The Feature Is Still Rolling Out</strong></h2>
+<p>Some Search Console users may not see the feature immediately.</p>
+<h2><strong>Data Can Take Several Days</strong></h2>
+<p>New properties may initially display empty charts.</p>
+<h2><strong>Historical Data May Be Limited</strong></h2>
+<p>A newly created property may only show data from the date collection began.</p>
+<h2><strong>Not Every Query Is Reported</strong></h2>
+<p>Google may hide some queries for privacy or processing reasons.</p>
+<h2><strong>Discover and News Reports Are Conditional</strong></h2>
+<p>These reports only appear when eligible traffic exists.</p>
+<p>Several issues may prevent reports from displaying data.</p>
+<h3><strong>The Property Was Added Recently</strong></h3>
+<p>Wait a few days for Google to collect and process data.</p>
+<h3><strong>The Content Has Not Appeared on Google</strong></h3>
+<p>A connected account may have no reportable impressions when its posts have not appeared in eligible Google results.</p>
+<h3><strong>The Feature Is Still Rolling Out</strong></h3>
+<p>Your Search Console account may not yet have full Platform Property access.</p>
+<h3><strong>The Wrong Social Account Was Connected</strong></h3>
+<p>Confirm the account name and profile URL.</p>
+<h3><strong>Authorisation Expired</strong></h3>
+<p>Google periodically checks ownership.</p>
+<p>When an external login expires or access is removed, reporting access may pause until you verify the connection again.</p>
+<p>Google states that after re-verification, users regain access to the same report without waiting for all data to accumulate again.&nbsp;&nbsp;&nbsp;</p>
+<h3><strong>The Selected Date Range Is Too Short</strong></h3>
+<p>The default reporting period is 28 days. Try a longer period when enough data is available.</p>
+<h3><strong>Filters Are Hiding Data</strong></h3>
+<p>Remove query, country, device, page or search appearance filters.</p>
+<p>Search Console treats a website and each social account as separate properties.</p>
+<p>You can switch between properties using the property selector.</p>
+<p>For a detailed comparison:</p>
+<ol>
+<li>Select the website property.</li>
+
+
+
+<li>Export the required performance report.</li>
+
+
+
+<li>Select the Instagram, TikTok, X or YouTube property.</li>
+
+
+
+<li>Export the same date range.</li>
+
+
+
+<li>Combine the reports in Google Sheets, Excel or a dashboard.</li>
+
+
+
+<li>Compare clicks, impressions, CTR, position, queries and content.</li>
+</ol>
+<p>Google allows report data to be exported in formats such as:</p>
+<ul>
+<li>Google Sheets</li>
+
+
+
+<li>Microsoft Excel</li>
+
+
+
+<li>CSV</li>
+</ul>
+<p>Exports are generally limited to the report data and rows currently available through the interface.&nbsp;&nbsp;&nbsp;</p>
+<p>For website conversions and visitor behaviour, combine Search Console with Google Analytics. Search Console focuses on activity before the user reaches a website, while Analytics measures what the visitor does after arriving.&nbsp;</p>
+<p>Platform Properties can be valuable for brands managing several content channels.</p>
+<p>An agency may create separate properties for:</p>
+<ul>
+<li>A client’s website</li>
+
+
+
+<li>The client’s Instagram profile</li>
+
+
+
+<li>The client’s YouTube channel</li>
+
+
+
+<li>The client’s TikTok account</li>
+
+
+
+<li>The client’s X account</li>
+</ul>
+<p>Google Search Console supports owners, full users and restricted users.</p>
+<p>Owners have full control and can add or remove users. Full users can view all data and perform selected actions. Restricted users have more limited viewing access.&nbsp;&nbsp;&nbsp;</p>
+<p>Rob Tech World recommends that the business owner retain verified ownership while agencies and team members receive only the access level required for their work.</p>
+<p>Businesses comparing service providers may find these resources useful:</p>
+<ul>
+<li><a href="../index.html#services">Top digital marketing companies in India for 2026</a></li>
+
+
+
+<li><a href="../index.html#services">Top e-commerce SEO companies in India</a></li>
+</ul>
+<p>Search performance tools provide useful data, but businesses should also evaluate the practical experience and credibility of the people managing their marketing.</p>
+<p>You can review the<a href="../portfolio.html"> Rob Tech World portfolio</a> and explore published<a href="../success-stories.html"> SEO success stories</a> to understand how search strategies are applied to real projects.</p>
+<p>Independent profiles and customer feedback are also available through:</p>
+<ul>
+<li><a href="https://www.trustpilot.com/review/robtechworld.com">Customer feedback on Trustpilot</a></li>
+
+
+
+<li><a href="https://techreviewer.co/companies/rob-tech-world">Company profile on TechReviewer</a></li>
+
+
+
+<li><a href="https://share.google/vnu7dlU48LcW2jCYk">Google customer reviews</a></li>
+</ul>
+<p>The introduction of Platform Properties changes how creators and businesses measure organic visibility.</p>
+<p>By learning <strong>How to Add Social Media to Google Search Console</strong>, you can understand which Instagram posts, TikTok videos, X posts and YouTube videos are being discovered through Google.</p>
+<p>However, connecting an account is only the beginning.</p>
+<p>The real value comes from studying queries, identifying useful topics, improving content quality and creating original information that satisfies the user’s intent.</p>
+<p>Platform Properties do not replace social platform analytics, and they do not automatically improve rankings. They provide search performance information that can guide smarter content decisions.</p>
+<p>Rob Tech World recommends combining Platform Properties with website SEO, social analytics, Google Analytics, user feedback and people-first content for a more complete digital visibility strategy.</p>
+<h2><strong>1. How do I connect Instagram to Google Search Console?</strong></h2>
+<p>Open Search Console, choose <strong>Add Property</strong>, select Instagram and complete the authorisation process using the Instagram account you own or manage. The feature is gradually rolling out, so Instagram may not appear in every account immediately.&nbsp;&nbsp;&nbsp;</p>
+<h2><strong>2. How do I connect YouTube to Google Search Console?</strong></h2>
+<p>Open the property selector, select <strong>Add Property</strong>, choose YouTube and authorise the correct channel. Once verified, allow several days for initial data processing.&nbsp;</p>
+<h2><strong>3. How do I add TikTok to Google Search Console?</strong></h2>
+<p>Select <strong>Add Property</strong>, choose TikTok, sign in to the relevant account and follow the verification instructions. TikTok must appear as an available platform in your Search Console account.</p>
+<h2><strong>4. Can I connect my X (Twitter) account to Google Search Console?</strong></h2>
+<p>Yes. X is one of the four platforms officially supported for Platform Properties at launch.&nbsp;&nbsp;&nbsp;</p>
+<h2><strong>5. What are Platform Properties in Google Search Console?</strong></h2>
+<p>Platform Properties are Search Console properties created for supported third-party social accounts or channels. They show how content from those accounts performs on Google.</p>
+<h2><strong>6. Which social media platforms are supported in Google Search Console?</strong></h2>
+<p>Instagram, TikTok, X and YouTube are currently supported. Facebook, LinkedIn and Pinterest are not listed as direct Platform Properties at launch.&nbsp;&nbsp;&nbsp;</p>
+<h2><strong>7. How do I verify my social media account in Google Search Console?</strong></h2>
+<p>Verification may use direct platform login or an automated connection through an existing website property. Follow the instructions shown during setup.&nbsp;&nbsp;&nbsp;</p>
+<h2><strong>8. What are Google Search Console Platform Properties used for?</strong></h2>
+<p>They are used to monitor clicks, impressions, CTR, average position, queries and individual social posts appearing across eligible Google surfaces.</p>
+<h2><strong>9. What is Google Search Console social media integration?</strong></h2>
+<p>It is the ability to connect supported social and video accounts to Search Console and monitor their organic performance on Google.</p>
+<h2><strong>10. How to add social media to Google Search Console?</strong></h2>
+<p>Open the property selector, click <strong>Add Property</strong>, select a supported platform, authorise the account and complete ownership verification.</p>
+<h2><strong>11. Can Google Search Console track Instagram?</strong></h2>
+<p>It can track how eligible Instagram content performs on Google. It does not track the complete performance of posts within the Instagram application.&nbsp;&nbsp;&nbsp;</p>
+<h2><strong>12. Can Google Search Console track YouTube videos?</strong></h2>
+<p>Yes, it can report how YouTube videos perform across eligible Google Search surfaces. YouTube Studio remains necessary for complete on-platform analytics.</p>
+<h2><strong>13. Does Google Search Console support TikTok?</strong></h2>
+<p>Yes. TikTok is officially supported as a Platform Property.</p>
+<h2><strong>14. Can I connect Facebook to Google Search Console?</strong></h2>
+<p>Facebook is not currently listed as a supported Platform Property. Continue using Facebook Insights and website analytics to evaluate Facebook activity.</p>
+<h2><strong>15. Can I connect LinkedIn to Google Search Console?</strong></h2>
+<p>LinkedIn is not included in the initial Platform Properties list. It cannot currently be added through the same direct setup used for Instagram, TikTok, X and YouTube.</p>
+<h2><strong>16. How do I monitor social media performance in Google Search Console?</strong></h2>
+<p>Open the relevant Platform Property and review its Performance, Insights and Achievements reports.</p>
+<h2><strong>17. Can I track keyword rankings for Instagram posts?</strong></h2>
+<p>You can see Google queries and average positions associated with eligible Instagram content. These are Google positions, not Instagram search rankings.</p>
+<h2><strong>18. Can I see search queries for my social media posts?</strong></h2>
+<p>Yes. Search Console can show queries that led users to supported social content, although privacy filters may prevent every query from appearing.&nbsp;</p>
+<h2><strong>19. Can I track Google Discover traffic for social media content?</strong></h2>
+<p>Yes, when the content receives eligible Discover traffic. The Discover report may not appear when no reportable traffic exists.</p>
+<h2><strong>20. How do I improve Instagram SEO using Google Search Console?</strong></h2>
+<p>Study high-impression queries, top-performing posts and CTR. Use the findings to improve captions, titles, on-screen text, spoken content and future topic selection.</p>
+<h2><strong>21. How do I optimize YouTube videos with Google Search Console?</strong></h2>
+<p>Use Google query data to improve titles, descriptions, thumbnails, transcripts and future video topics. Combine Search Console information with YouTube Studio analytics.</p>
+<h2><strong>22. How do I improve TikTok SEO with Search Console?</strong></h2>
+<p>Identify the Google queries connected with TikTok visibility. Then improve opening statements, spoken keywords, captions, text overlays and topic relevance.</p>
+<h2><strong>23. Is Google Search Console useful for content creators?</strong></h2>
+<p>Yes. It shows how creator content is discovered through Google, even when the creator does not operate a separate website.&nbsp;</p>
+<h2><strong>24. Is Google Search Console useful for influencers?</strong></h2>
+<p>Yes. Influencers can identify searchable topics, top-performing posts, and Google queries related to their content.</p>
+<h2><strong>25. Is Google Search Console useful for brands?</strong></h2>
+<p>Yes. Brands can monitor organic Google visibility across supported social properties and compare it with website performance.</p>
+<h2><strong>26. Is Google Search Console useful for agencies?</strong></h2>
+<p>Yes. Agencies can manage separate website and platform properties for clients, provided they receive the appropriate access and authorization.</p>
+<h2><strong>27. Can I connect multiple social media accounts to Search Console?</strong></h2>
+<p>Yes. Each profile or channel should be added as a separate platform property.<br><br><strong>28. What metrics are available for Platform Properties?</strong></p>
+<p>Available metrics include clicks, impressions, CTR and average position. Reports may also include queries, individual posts, countries, devices and eligible Google surfaces.</p>
+<h2><strong>29. How long does it take for social media data to appear in Search Console?</strong></h2>
+<p>Google says it can take a few days after setup for data to appear.&nbsp;</p>
+<h2><strong>30. Why is my social media data not showing in Search Console?</strong></h2>
+<p>The property may be new, the account may not have received Google visibility, authorisation may have expired, filters may be active or the rollout may not be complete.</p>
+<h2><strong>31. Can I export social media performance reports from Search Console?</strong></h2>
+<p>Yes. Google confirms that Platform Property performance data can be exported. Common report formats include Google Sheets, Excel and CSV.&nbsp;</p>
+<h2><strong>32. Can I compare website and social media performance in Search Console?</strong></h2>
+<p>You can switch between properties and export comparable date ranges. A combined native report may not always be available, so spreadsheets or dashboards may be required.</p>
+<h2><strong>33. Does connecting social media improve SEO?</strong></h2>
+<p>No. Adding a property does not change rankings. It only allows you to monitor performance.</p>
+<h2><strong>34. Can Google Search Console help increase social media visibility?</strong></h2>
+<p>It can help indirectly by showing useful queries, strong content and low-CTR opportunities. Applying those insights may improve future content performance.</p>
+<h2><strong>35. How does Google Search Console help creators grow?</strong></h2>
+<p>It helps creators understand what people search for, which posts attract clicks and which topics have increasing visibility.</p>
+<h2><strong>36. Is Google Search Console useful for influencers?</strong></h2>
+<p>Yes. It provides an additional source of organic discovery data beyond follower counts, likes and platform reach.</p>
+<h2><strong>37. What is the difference between Website Properties and Platform Properties?</strong></h2>
+<p>Website Properties represent domains or URL prefixes owned by a site operator. Platform Properties represent supported accounts hosted on platforms such as Instagram, TikTok, X and YouTube.</p>
+<h2><strong>38. How do I verify Platform Properties in Google Search Console?</strong></h2>
+<p>Select the relevant platform and complete the on-screen authorisation process. Verification may occur through platform login or a recognised connection with an existing site.&nbsp;</p>
+<h2><strong>39. Can I share access to my Platform Property?</strong></h2>
+<p>Search Console properties generally support owners, full users and restricted users. Owners can add users through <strong>Settings &gt; Users and Permissions</strong> when that option is available for the property.</p>
+<h2><strong>40. How do I remove a connected social media account from Search Console?</strong></h2>
+<p>Open the property, go to Settings and remove the property from your account. You may also need to revoke the platform authorisation when you want to prevent automatic re-verification. Removing a property does not remove its content from Google.</p>
+<h2><strong>41. What is Google Search Console social analytics?</strong></h2>
+<p>It refers to Search Console data showing how supported social content performs on Google, including impressions, clicks, queries and positions.</p>
+<h2><strong>42. What is Google Search Console creator analytics?</strong></h2>
+<p>It is the use of Platform Properties, Insights and Performance reports to understand how creator content is discovered through Google.</p>
+<h2><strong>43. How do I monitor Instagram search performance?</strong></h2>
+<p>Use the Instagram Platform Property for Google performance and Instagram Insights for performance inside Instagram. The two reports measure different environments.</p>
+<h2><strong>44. How do I monitor YouTube search performance?</strong></h2>
+<p>Use Search Console to monitor YouTube videos appearing on Google. Use YouTube Studio to monitor searches and discovery occurring inside YouTube.</p>
+<h2><strong>45. How do I monitor TikTok search performance?</strong></h2>
+<p>Use Search Console for Google visibility and TikTok Analytics for performance within TikTok.</p>
+<h2><strong>46. How can I measure Google Search visibility for social media?</strong></h2>
+<p>Connect each supported account as a Platform Property and monitor impressions, clicks, CTR, average position, posts and queries.</p>
+<h2><strong>47. What is a Search Console social keyword report?</strong></h2>
+<p>It is the query data associated with a Platform Property. It shows terms that caused social content to appear or receive clicks through Google.</p>
+<h2><strong>48. What is included in a Platform Properties setup guide?</strong></h2>
+<p>A proper guide includes account preparation, platform selection, authorisation, ownership verification, data collection, reporting and troubleshooting.</p>
+<h2><strong>49. What is the Google Search Console social performance dashboard?</strong></h2>
+<p>It is the collection of Performance, Insights and Achievements reports available for a verified Platform Property.</p>
+<h2><strong>50. Where can I find a complete guide to connecting social media with Google Search Console?</strong></h2>
+<p>Follow this article’s setup process: open Search Console, select <strong>Add Property</strong>, choose Instagram, TikTok, X or YouTube, verify ownership and wait a few days for performance data.</p>
+<p>Robin Singh</p>
+            </div>
+          </article>
+
+          <aside class="bp-sidebar">
+            <div class="bp-side-card bp-cta-card">
+              <span class="bp-side-eyebrow">Free Growth Audit</span>
+              <h3>Want Higher Rankings &amp; Qualified Leads?</h3>
+              <p>Get a tailored SEO, website design, or performance marketing roadmap built for your business goals.</p>
+              <ul class="bp-cta-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  Technical SEO &amp; Backlink Audit
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  Conversion-Focused UI/UX Review
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  Custom 90-Day Growth Roadmap
+                </li>
+              </ul>
+              <a href="../contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Book Free Consultation &rarr;</a>
+              <a href="tel:+919816143435" class="bp-cta-call">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Call +91 98161 43435
+              </a>
+            </div>
+
+            <div class="bp-side-card">
+              <span class="bp-side-eyebrow">More From Our Blog</span>
+              <h3>Related Articles</h3>
+              <div class="bp-related-list">
+              <a href="how-to-improve-your-websites-visibility-in-ai-results-generative-engine-optimization-tips.html">How To Improve Your Website’s Visibility in AI Results: Generative Engine Optimization Tips</a>
+              <a href="how-to-increase-organic-traffic-through-seo.html">How to Increase Organic Traffic Through SEO?</a>
+              <a href="how-to-rank-your-google-business-profile-in-the-top-3-of-google-maps.html">How to Rank Your Google Business Profile in the Top 3 of Google Maps: The Complete Local SEO Guide for 2026</a>
+              <a href="how-to-rank-your-website-on-google-in-2026-complete-beginner-guide.html">How to Rank Your Website on Google in 2026: Complete Beginner Guide</a>
+              <a href="how-to-use-ai-to-rank-higher-in-google-ai-for-seo.html">How to Use AI to Rank Higher in Google (AI for SEO)?</a>
+              </div>
+              <a href="../blogs.html" class="bp-all-link">&larr; View All Blogs</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL PRESENCE & CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info" data-reveal="left">
+            <span class="section-eyebrow">Global Presence</span>
+            <h2 class="section-title">Ready to Grow Your Business Online?</h2>
+            <p class="body-text">
+              Speak directly with our team about your next website, custom software, or SEO &amp; paid growth campaign.
+            </p>
+
+            <div class="office-cards">
+              <div class="office-card">
+                <span class="office-code">IN</span>
+                <div class="office-body">
+                  <div class="office-head">
+                    <strong>India HQ (Zirakpur / Chandigarh)</strong>
+                    <span class="office-badge">Headquarters</span>
+                  </div>
+                  <p>Unit Number 325, 3rd Floor, Global Business Park, Zirakpur, Punjab 140603</p>
+                </div>
+              </div>
+              <div class="office-card office-red">
+                <span class="office-code red">US</span>
+                <div class="office-body">
+                  <div class="office-head">
+                    <strong>United States Office</strong>
+                    <span class="office-badge red">North America</span>
+                  </div>
+                  <p>#3355 Hewitt Ave, Aspen Hill, MD 20906, United States</p>
+                </div>
+              </div>
+              <div class="office-card">
+                <span class="office-code">CA</span>
+                <div class="office-body">
+                  <div class="office-head">
+                    <strong>Canada Office</strong>
+                    <span class="office-badge">Canada Desk</span>
+                  </div>
+                  <p>26 Finch Cres, London, ON N6E 2E5, Canada</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="direct-contact-links">
+              <a href="tel:+919816143435" class="dc-link">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>+91 98161 43435</span>
+              </a>
+              <a href="tel:+917876715398" class="dc-link">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>+91 78767 15398</span>
+              </a>
+              <a href="mailto:robin@robtechworld.com" class="dc-link">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>robin@robtechworld.com</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-card" data-reveal="right">
+            <h3>Request a Free Consultation</h3>
+            <p>Share your requirements and receive a project plan within 24 hours.</p>
+            <form id="contactForm" class="quote-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cName">Your Name *</label>
+                  <input type="text" id="cName" required placeholder="Full name" />
+                </div>
+                <div class="form-group">
+                  <label for="cPhone">Phone / WhatsApp *</label>
+                  <input type="tel" id="cPhone" required placeholder="+91 98XXX XXXXX" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cEmail">Email Address *</label>
+                  <input type="email" id="cEmail" required placeholder="you@company.com" />
+                </div>
+                <div class="form-group">
+                  <label for="cService">Service Needed</label>
+                  <select id="cService">
+                    <option value="Custom Website Design">Custom Website Design</option>
+                    <option value="Website & Software Development">Website &amp; Software Development</option>
+                    <option value="WordPress Development">WordPress Development</option>
+                    <option value="E-commerce Development">E-commerce (Shopify / WooCommerce)</option>
+                    <option value="SEO Services">SEO &amp; Organic Growth</option>
+                    <option value="Google Ads & Meta Ads">Google Ads &amp; Meta Ads (PPC)</option>
+                    <option value="Hire Dedicated Developer">Hire Dedicated Developer</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="cMessage">Project Details</label>
+                <textarea id="cMessage" rows="3" placeholder="Tell us about your project scope, goals, or existing website URL..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                Send Inquiry
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <div class="form-feedback" id="contactFeedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta-strip">
+        <div class="fcs-copy">
+          <h3>Have a Project in Mind? Let&rsquo;s Build Something Remarkable.</h3>
+          <p>Dedicated design, engineering &amp; SEO teams serving India, USA, Canada, UK, Australia &amp; UAE.</p>
+        </div>
+        <div class="fcs-actions">
+          <button type="button" class="btn btn-primary open-quote-modal">Start Your Project &rarr;</button>
+          <a href="tel:+919816143435" class="btn btn-outline">Call +91 98161 43435</a>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="../images/robtech-logo.webp" alt="Rob Tech World" class="footer-logo" height="50" />
+          <p class="ceo-quote">
+            &ldquo;As the CEO of Rob Tech World, my team and I are committed to helping businesses grow with innovative and result-driven web, SEO, and digital marketing strategies.&rdquo;
+          </p>
+          <span class="ceo-sig">&mdash; Robin Singh, Founder &amp; CEO</span>
+          <div class="social-row">
+            <a href="https://www.facebook.com/robtechworld" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/rob_tech_world" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/rob-tech-world-designing-development-marketing/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@robtechworld" target="_blank" rel="noopener" aria-label="YouTube" class="soc-red">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#ffffff"/></svg>
+            </a>
+            <a href="https://api.whatsapp.com/send?phone=919816143435" target="_blank" rel="noopener" aria-label="WhatsApp" class="soc-red">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.03 2c-5.51 0-9.98 4.47-9.98 9.98 0 1.76.46 3.48 1.33 4.99L2 22l5.17-1.36a9.94 9.94 0 0 0 4.86 1.26h.01c5.51 0 9.98-4.47 9.98-9.98S17.54 2 12.03 2zm5.81 14.17c-.25.7-1.43 1.34-1.99 1.41-.51.07-1.15.1-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.02 2.1 1.34 2.4 1.49.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="../about.html">About Us</a>
+          <a href="../about-team.html">Our Team</a>
+          <a href="../index.html#strategy">Our Process</a>
+          <a href="../case-studies.html">Case Studies</a>
+          <a href="../index.html#industries">Industries</a>
+          <a href="../index.html#reviews">Client Reviews</a>
+          <a href="../faqs.html">FAQs</a>
+          <a href="../contact.html">Contact Us</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="../services/custom-website-design.html">Custom Website Design</a>
+          <a href="../services/wordpress-woocommerce.html">WordPress &amp; Laravel</a>
+          <a href="../services/ecommerce-shopify-stores.html">E-commerce Development</a>
+          <a href="../seo-services.html">SEO Services</a>
+          <a href="../services/google-search-shopping-ads.html">Google &amp; Meta Ads</a>
+          <a href="../services/ui-ux-figma-systems.html">UI/UX &amp; Branding</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <a href="tel:+919816143435" class="fc-contact">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+91 98161 43435</span>
+          </a>
+          <a href="tel:+917876715398" class="fc-contact">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+91 78767 15398</span>
+          </a>
+          <a href="mailto:robin@robtechworld.com" class="fc-contact">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>robin@robtechworld.com</span>
+          </a>
+          <p class="footer-addr">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Unit 325, 3rd Floor, Global Business Park, Zirakpur, Punjab 140603</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear">2026</span> Rob Tech World. All Rights Reserved.</span>
+        <div class="footer-bottom-right">
+          <span>Web Design &bull; Development &bull; Digital Marketing</span>
+          <span class="footer-rating-pill">4.9/5 Google Rated</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- QUOTE MODAL -->
+  <div class="modal-backdrop" id="quoteModalBackdrop" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+      <button type="button" class="modal-close" id="quoteModalClose" aria-label="Close modal">&times;</button>
+      <div class="modal-head">
+        <img src="../images/robtech-logo.webp" alt="Rob Tech World" height="36" />
+        <h3 id="quoteModalTitle">Request a Project Quote</h3>
+        <p>Tell us what you are looking to build and our team will respond within 24 hours.</p>
+      </div>
+      <form id="modalQuoteForm" class="quote-form">
+        <div class="form-group">
+          <label for="mName">Full Name *</label>
+          <input type="text" id="mName" required placeholder="Your full name" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="mEmail">Email *</label>
+            <input type="email" id="mEmail" required placeholder="name@company.com" />
+          </div>
+          <div class="form-group">
+            <label for="mPhone">Phone / WhatsApp *</label>
+            <input type="tel" id="mPhone" required placeholder="+91 98XXX XXXXX" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="mService">Interested Service</label>
+          <select id="mService">
+            <option value="Custom Website Design">Custom Website Design</option>
+            <option value="Website & Software Development">Website &amp; Software Development</option>
+            <option value="WordPress Development">WordPress Development</option>
+            <option value="E-commerce Development">E-commerce Development</option>
+            <option value="SEO Services">SEO Services</option>
+            <option value="Google Ads & Meta Ads">Google Ads &amp; Meta Ads</option>
+            <option value="UI/UX & Graphic Design">UI/UX &amp; Graphic Design</option>
+            <option value="Social Media & Lead Generation">Social Media &amp; Lead Generation</option>
+            <option value="Hire Dedicated Developer">Hire Dedicated Developer</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="mDetails">Brief Description</label>
+          <textarea id="mDetails" rows="3" placeholder="Share your goals, timeline, or current website..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Submit Quote Request</button>
+        <div class="form-feedback" id="modalFeedback" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- FLOATING WHATSAPP & BACK TO TOP -->
+  <div class="floating-dock">
+    <a href="https://api.whatsapp.com/send?phone=919816143435" target="_blank" rel="noopener" class="float-wa" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.03 2c-5.51 0-9.98 4.47-9.98 9.98 0 1.76.46 3.48 1.33 4.99L2 22l5.17-1.36a9.94 9.94 0 0 0 4.86 1.26h.01c5.51 0 9.98-4.47 9.98-9.98S17.54 2 12.03 2zm5.81 14.17c-.25.7-1.43 1.34-1.99 1.41-.51.07-1.15.1-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.02 2.1 1.34 2.4 1.49.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></svg>
+    </a>
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>

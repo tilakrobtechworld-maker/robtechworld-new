@@ -1,0 +1,114 @@
+/* Contact Us Page Specific Styles (contact.html) */
+
+/* ---------- CONTACT US PAGE ---------- */
+.contact-hero {
+  background: #ffffff;
+  padding: 48px 0;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-hero-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 44px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.contact-hero-left .ch-meta-row {
+  justify-content: flex-start;
+  margin-bottom: 16px;
+}
+
+.contact-hero-left .lead-text {
+  color: #000000;
+  margin: 0 0 26px;
+}
+
+.contact-hero .ch-status-pill {
+  background: #f8fafc;
+  border-color: #dce5f0;
+  color: var(--ink-strong);
+}
+
+.contact-hero .amb-dot {
+  background: #16a34a;
+  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.16);
+}
+
+.contact-strip {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  text-align: left;
+}
+
+.cs-item {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  box-shadow: 0 4px 16px rgba(11, 19, 36, 0.04);
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.cs-item:hover {
+  transform: translateY(-4px);
+  border-color: rgba(30, 84, 163, 0.35);
+  box-shadow: 0 14px 30px rgba(30, 84, 163, 0.10);
+}
+
+.cs-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  transition: background 0.22s ease, color 0.22s ease;
+}
+
+.cs-icon.si-blue { background: #eef4fc; color: var(--blue-logo); }
+.cs-icon.si-red  { background: #fdf0f1; color: var(--red-logo); }
+
+.cs-item:hover .cs-icon.si-blue {
+  background: var(--blue-logo);
+  color: #ffffff;
+}
+
+.cs-item:hover .cs-icon.si-red {
+  background: var(--red-logo);
+  color: #ffffff;
+}
+
+.cs-item small {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+.cs-item strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--ink-strong);
+  word-break: break-word;
+}
+
+@media (max-width: 960px) {
+  .contact-hero-split { grid-template-columns: 1fr; gap: 32px; }
+  .contact-strip { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .contact-strip { grid-template-columns: 1fr; }
+}
