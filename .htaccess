@@ -1,0 +1,22 @@
+# Protect Laravel Core & Sensitive Files When Deployed Directly to a Shared Web Root
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct web access to any sensitive dotfiles (.env, .git, etc.) and Laravel application directories
+    RewriteRule ^(app|bootstrap|config|database|resources|routes|storage|tests|vendor)(/|$) - [F,L]
+    RewriteRule ^(\.env.*|\.git.*|artisan|composer\.(json|lock)|phpunit\.xml|package(-lock)?\.json|README\.md|DEPLOYMENT_GUIDE\.md)$ - [F,L]
+
+    # Route everything safely into Laravel's public/ document root
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L,QSA]
+</IfModule>
+
+<FilesMatch "^(\.env.*|artisan|composer\.(json|lock)|phpunit\.xml)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
