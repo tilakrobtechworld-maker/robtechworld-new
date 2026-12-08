@@ -34,6 +34,8 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 86px;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 body {
@@ -43,6 +45,7 @@ body {
   background: var(--bg-page);
   line-height: 1.65;
   overflow-x: hidden;
+  max-width: 100%;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -245,6 +248,7 @@ img { max-width: 100%; display: block; }
   gap: 4px;
   opacity: 0;
   visibility: hidden;
+  pointer-events: none;
   transform: translateY(10px);
   transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
   z-index: 1000;
@@ -254,6 +258,7 @@ img { max-width: 100%; display: block; }
 .nav-dropdown.has-simple:focus-within .about-dropdown {
   opacity: 1;
   visibility: visible;
+  pointer-events: auto;
   transform: translateY(0);
 }
 
@@ -1830,10 +1835,18 @@ img { max-width: 100%; display: block; }
 }
 
 @media (max-width: 640px) {
+  .container { width: min(1350px, 100% - 28px); }
   .hide-sm, .top-bar-right { display: none; }
-  .section { padding: 62px 0; }
-  .hero { padding: 48px 0 64px; }
-  .hero-trust-row { flex-wrap: wrap; gap: 14px; }
+  .top-bar-inner { padding: 7px 0; font-size: 0.76rem; }
+  .header-inner { height: 64px; gap: 10px; }
+  .brand-logo img { height: 38px; }
+  .header-actions { gap: 8px; }
+  .header-actions .btn-primary { padding: 8px 12px; font-size: 0.78rem; }
+  .section { padding: 36px 0; }
+  .hero { padding: 36px 0 48px; }
+  .hero-trust-row { flex-wrap: wrap; gap: 12px; }
+  .hero-actions,
+  .about-actions { flex-wrap: wrap; gap: 10px; }
   .hero-visual-wrap { padding: 6px; }
   .hv-vec-1, .hv-vec-3 { padding: 6px 10px; font-size: 0.72rem; }
   .hv-vec-2, .hv-vec-4, .hv-vec-5 { transform: scale(0.75); }
@@ -1844,9 +1857,17 @@ img { max-width: 100%; display: block; }
   .stats-grid,
   .footer-grid,
   .form-row { grid-template-columns: 1fr; }
-  .hire-banner { padding: 28px 22px; }
-  .contact-form-card { padding: 24px 20px; }
-  .leadership-card { padding: 24px 20px; }
+  .hire-banner { padding: 28px 20px; }
+  .contact-form-card { padding: 24px 18px; }
+  .leadership-card { padding: 24px 18px; }
+  .slider-controls { gap: 8px; }
+}
+
+@media (max-width: 480px) {
+  .header-actions .open-quote-modal { display: none; }
+  .hero-actions .btn { width: 100%; justify-content: center; }
+  .top-sep { display: none; }
+  .top-bar-left { gap: 12px; }
 }
 
 /* ---------- ABOUT US PAGE ---------- */
@@ -1920,4 +1941,33 @@ img { max-width: 100%; display: block; }
 .tab-btn.active:hover {
   background: linear-gradient(135deg, var(--blue-logo) 0%, #153e7d 100%);
   color: #ffffff;
+}
+
+@media (max-width: 640px) {
+  .service-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 8px;
+    width: 100%;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .tab-btn {
+    width: auto;
+    padding: 8px 15px;
+    font-size: 0.8rem;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 1px solid #dbe4f0;
+    box-shadow: 0 2px 8px rgba(11, 19, 36, 0.04);
+  }
+  .tab-btn.active {
+    border-color: var(--blue-logo);
+    background: linear-gradient(135deg, var(--blue-logo) 0%, #153e7d 100%);
+    color: #ffffff;
+  }
 }

@@ -245,6 +245,7 @@
 
 @media (max-width: 960px) {
   .values-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-grid,
   .about-offices-grid,
   .story-grid,
   .leadership-card { grid-template-columns: 1fr; }

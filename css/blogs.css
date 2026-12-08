@@ -84,3 +84,15 @@
   justify-content: center;
   margin-top: 32px;
 }
+
+@media (max-width: 900px) {
+  .featured-blog-card {
+    grid-template-columns: 1fr;
+  }
+  .featured-blog-thumb img {
+    min-height: 220px;
+  }
+  .featured-blog-body {
+    padding: 24px 20px;
+  }
+}
